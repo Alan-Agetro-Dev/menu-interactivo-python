@@ -29,6 +29,20 @@ def main():
     # Función principal del programa
     mostrar_menu()
 
+    # Se pide al usuario que elija una opción del menú
+    opcion = leer_entero("Elige una opción: ")
+
+    # Validación de la opción elegida
+    if opcion == 1:
+        print("Elegiste la opción 1: Tabla de multiplicar")
+    elif opcion == 2:
+        print("Elegiste la opción 2: Pedir número positivo")
+    elif opcion == 3:
+        print("Saliendo del programa...")
+    else:
+        print("Opción no válida. Intenta de nuevo.")
+
+
 # Punto de entrada del programa
 if __name__ == "__main__":
     main()
