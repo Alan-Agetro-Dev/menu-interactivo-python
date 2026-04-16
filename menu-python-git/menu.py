@@ -2,14 +2,6 @@
 # Permite al usuario elegir entre distintas opciones
 # y valida la entrada para evitar errores
 
-def main():
-    # Función principal del programa
-    # Por ahora solo muestra un mensaje inicial
-    print("Programa en construcción...")
-
-# Programa que muestra un menú interactivo
-# El proyecto se desarrolla por etapas para mostrar crecimiento en Python
-
 def leer_entero(mensaje):
     """
     Solicita al usuario un número entero.
@@ -22,14 +14,21 @@ def leer_entero(mensaje):
         except ValueError:
             print("Entrada no válida. Por favor ingresa un número entero.")
 
+def mostrar_menu():
+    """
+    Muestra las opciones disponibles del programa.
+    """
+    print("\n--- Menú ---")
+    print("1. Tabla de multiplicar")
+    print("2. Pedir número positivo")
+    print("3. Salir")
+
+
 
 def main():
     # Función principal del programa
-    print("Programa en construcción...")
+    mostrar_menu()
 
-# Punto de entrada del programas
-# Este bloque asegura que el programa se ejecute
-# solo cuando el archivo se ejecuta directamente
-# y no cuando se importa como módulo
+# Punto de entrada del programa
 if __name__ == "__main__":
     main()
