@@ -24,6 +24,16 @@ def mostrar_menu():
     print("3. Salir")
 
 
+def tabla_multiplicar():
+    """
+    Muestra la tabla de multiplicar de un número ingresado por el usuario.
+    """
+    numero = leer_entero("Ingresa un número entero para ver su tabla: ")
+
+    print(f"\nTabla del {numero}")
+    for i in range(1, 11):
+        print(f"{numero} x {i} = {numero * i}")
+
 
 def main():
     # Función principal del programa
@@ -41,7 +51,6 @@ def main():
         print("Saliendo del programa...")
     else:
         print("Opción no válida. Intenta de nuevo.")
-
 
 # Punto de entrada del programa
 if __name__ == "__main__":
