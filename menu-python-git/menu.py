@@ -14,6 +14,7 @@ def leer_entero(mensaje):
         except ValueError:
             print("Entrada no válida. Por favor ingresa un número entero.")
 
+
 def mostrar_menu():
     """
     Muestra las opciones disponibles del programa.
@@ -35,6 +36,21 @@ def tabla_multiplicar():
         print(f"{numero} x {i} = {numero * i}")
 
 
+def pedir_numero_positivo():
+    """
+    Solicita al usuario un número positivo.
+    Repite la petición hasta que el número sea mayor que cero.
+    """
+    numero = 0
+
+    while numero <= 0:
+        numero = leer_entero("Ingresa un número positivo: ")
+        if numero <= 0:
+            print("El número no es positivo. Intenta de nuevo.")
+
+    print(f"Gracias. Ingresaste el número positivo: {numero}")
+
+
 def main():
     # Función principal del programa
     mostrar_menu()
@@ -45,12 +61,15 @@ def main():
     # Validación de la opción elegida
     if opcion == 1:
         print("Elegiste la opción 1: Tabla de multiplicar")
+        tabla_multiplicar()
     elif opcion == 2:
         print("Elegiste la opción 2: Pedir número positivo")
+        pedir_numero_positivo()
     elif opcion == 3:
         print("Saliendo del programa...")
     else:
         print("Opción no válida. Intenta de nuevo.")
+
 
 # Punto de entrada del programa
 if __name__ == "__main__":
