@@ -1,6 +1,4 @@
-# Programa que muestra un menú interactivo
-# Permite al usuario elegir entre distintas opciones
-# y valida la entrada para evitar errores
+# Programa de consola con menu interactivo.
 
 def leer_entero(mensaje):
     """
@@ -52,7 +50,11 @@ def pedir_numero_positivo():
 
 
 def main():
-    # Función principal del programa
+    """
+    Función principal del programa
+    Controla el flujo del menu y las opciones.
+    """
+
     mostrar_menu()
 
     # Se pide al usuario que elija una opción del menú
